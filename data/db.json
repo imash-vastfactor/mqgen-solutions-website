@@ -1,0 +1,604 @@
+{
+  "careers": [
+    {
+      "id": "1",
+      "title": "Senior Cloud Architect",
+      "department": "Engineering",
+      "location": "Atlanta, GA",
+      "type": "Full-Time",
+      "workplace": "Hybrid",
+      "salary": "$140k - $180k",
+      "description": "Lead enterprise cloud transformations.",
+      "requirements": "AWS Certified, 8+ years experience."
+    },
+    {
+      "id": "2",
+      "title": "DevSecOps Engineer",
+      "department": "Security",
+      "location": "Remote",
+      "type": "Full-Time",
+      "workplace": "Remote",
+      "salary": "$130k - $160k",
+      "description": "Implement zero-trust security pipelines.",
+      "requirements": "Kubernetes, CI/CD, CyberSec background."
+    },
+    {
+      "id": "3",
+      "title": "Product Designer (UI/UX)",
+      "department": "Design",
+      "location": "New York, NY",
+      "type": "Full-Time",
+      "workplace": "Onsite",
+      "salary": "$110k - $140k",
+      "description": "Design modern SaaS interfaces.",
+      "requirements": "Figma, Portfolio, 5+ years."
+    },
+    {
+      "id": "4",
+      "title": "Frontend Developer (React)",
+      "department": "Engineering",
+      "location": "Hyderabad, IN",
+      "type": "Full-Time",
+      "workplace": "Hybrid",
+      "salary": "Competitive",
+      "description": "Build high-performance web apps.",
+      "requirements": "React, Next.js, TypeScript."
+    },
+    {
+      "id": "5",
+      "title": "Technical Project Manager",
+      "department": "Operations",
+      "location": "Atlanta, GA",
+      "type": "Contract",
+      "workplace": "Hybrid",
+      "salary": "$90/hr",
+      "description": "Manage agile delivery teams.",
+      "requirements": "PMP, Agile, Jira."
+    },
+    {
+      "id": "6",
+      "title": "Data Scientist",
+      "department": "Data",
+      "location": "London, UK",
+      "type": "Full-Time",
+      "workplace": "Remote",
+      "salary": "£90k - £120k",
+      "description": "Build predictive ML models.",
+      "requirements": "Python, PyTorch, SQL."
+    },
+    {
+      "id": "7",
+      "title": "Backend Go Developer",
+      "department": "Engineering",
+      "location": "Berlin, DE",
+      "type": "Full-Time",
+      "workplace": "Hybrid",
+      "salary": "€80k - €110k",
+      "description": "Develop microservices in Golang.",
+      "requirements": "Golang, gRPC, Docker."
+    },
+    {
+      "id": "8",
+      "title": "Customer Success Manager",
+      "department": "Sales",
+      "location": "Austin, TX",
+      "type": "Full-Time",
+      "workplace": "Onsite",
+      "salary": "$90k - $110k",
+      "description": "Ensure enterprise client retention.",
+      "requirements": "B2B SaaS experience."
+    },
+    {
+      "id": "9",
+      "title": "Cloud Solutions Architect",
+      "department": "Engineering",
+      "location": "Remote",
+      "type": "Full-Time",
+      "workplace": "Remote",
+      "salary": "$150k - $190k",
+      "description": "Design multi-cloud enterprise solutions.",
+      "requirements": "Azure, GCP, AWS."
+    },
+    {
+      "id": "10",
+      "title": "QA Automation Engineer",
+      "department": "Engineering",
+      "location": "Hyderabad, IN",
+      "type": "Full-Time",
+      "workplace": "Hybrid",
+      "salary": "Competitive",
+      "description": "Write end-to-end testing frameworks.",
+      "requirements": "Cypress, Selenium, JS."
+    }
+  ],
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Implementing Zero-Trust Networks from Scratch",
+      "author": "David Chen",
+      "category": "Cybersecurity",
+      "date": "Aug 05, 2026",
+      "readTime": "8 min read",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800",
+      "description": "Learn to design zero-trust networks.",
+      "content": "<p>Full content goes here...</p>",
+      "featured": "Yes"
+    },
+    {
+      "id": "2",
+      "title": "React vs Vue in Enterprise Applications",
+      "author": "Sarah Jenkins",
+      "category": "Frontend",
+      "date": "Jul 28, 2026",
+      "readTime": "5 min read",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&q=80&w=800",
+      "description": "Comparing modern UI frameworks.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "3",
+      "title": "Automating CI/CD Pipelines with AI",
+      "author": "Mike Ross",
+      "category": "DevOps",
+      "date": "Jul 21, 2026",
+      "readTime": "6 min read",
+      "image": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&q=80&w=800",
+      "description": "Using LLMs to fix build pipelines.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "4",
+      "title": "The Future of Quantum Computing",
+      "author": "Elena Rostova",
+      "category": "Innovation",
+      "date": "Jul 15, 2026",
+      "readTime": "12 min read",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+      "description": "How quantum changes cryptography.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "5",
+      "title": "Mastering Kubernetes Operators",
+      "author": "John Doe",
+      "category": "Cloud",
+      "date": "Jul 10, 2026",
+      "readTime": "10 min read",
+      "image": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?auto=format&fit=crop&q=80&w=800",
+      "description": "Build custom K8s controllers.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "6",
+      "title": "Why Rust is the Future of Systems",
+      "author": "Alice Cooper",
+      "category": "Engineering",
+      "date": "Jul 01, 2026",
+      "readTime": "7 min read",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800",
+      "description": "Memory safety without garbage collection.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "7",
+      "title": "Data Mesh vs Data Fabric",
+      "author": "Bob Smith",
+      "category": "Data",
+      "date": "Jun 25, 2026",
+      "readTime": "9 min read",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+      "description": "Architecting modern data lakes.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "8",
+      "title": "Scaling Node.js to Millions",
+      "author": "Charlie Day",
+      "category": "Backend",
+      "date": "Jun 18, 2026",
+      "readTime": "6 min read",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=800",
+      "description": "Tips for high throughput APIs.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "9",
+      "title": "Serverless Architecture Traps",
+      "author": "Diana Prince",
+      "category": "Cloud",
+      "date": "Jun 10, 2026",
+      "readTime": "8 min read",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800",
+      "description": "Avoiding cold starts and vendor lock-in.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    },
+    {
+      "id": "10",
+      "title": "Web3 in the Enterprise",
+      "author": "Eve Adams",
+      "category": "Web3",
+      "date": "Jun 01, 2026",
+      "readTime": "11 min read",
+      "image": "https://images.unsplash.com/photo-1621416894569-0f39ed31d247?auto=format&fit=crop&q=80&w=800",
+      "description": "Private blockchains for supply chains.",
+      "content": "<p>Content...</p>",
+      "featured": "No"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "Enterprise Cloud Summit 2026",
+      "date": "August 15, 2026",
+      "time": "09:00 AM",
+      "location": "Atlanta, GA",
+      "format": "Hybrid",
+      "category": "Conference",
+      "color": "bg-[#01134c]"
+    },
+    {
+      "id": "2",
+      "title": "Zero-Trust Architecture Workshop",
+      "date": "September 05, 2026",
+      "time": "10:00 AM",
+      "location": "Hyderabad Hub",
+      "format": "Onsite",
+      "category": "Workshop",
+      "color": "bg-[#3bb4ff]"
+    },
+    {
+      "id": "3",
+      "title": "AI in FinTech Leadership Panel",
+      "date": "October 12, 2026",
+      "time": "02:00 PM",
+      "location": "New York City",
+      "format": "Onsite",
+      "category": "Panel",
+      "color": "bg-[#0a9905]"
+    },
+    {
+      "id": "4",
+      "title": "DevSecOps Masterclass",
+      "date": "November 20, 2026",
+      "time": "01:00 PM",
+      "location": "Virtual",
+      "format": "Virtual",
+      "category": "Masterclass",
+      "color": "bg-[#f1c307]"
+    },
+    {
+      "id": "5",
+      "title": "Global Partner Meetup",
+      "date": "December 05, 2026",
+      "time": "06:00 PM",
+      "location": "London, UK",
+      "format": "Hybrid",
+      "category": "Networking",
+      "color": "bg-[#01134c]"
+    },
+    {
+      "id": "6",
+      "title": "Kubernetes Community Day",
+      "date": "January 15, 2027",
+      "time": "09:00 AM",
+      "location": "Berlin, DE",
+      "format": "Onsite",
+      "category": "Conference",
+      "color": "bg-[#3bb4ff]"
+    },
+    {
+      "id": "7",
+      "title": "Web3 Innovators Summit",
+      "date": "February 20, 2027",
+      "time": "10:00 AM",
+      "location": "Virtual",
+      "format": "Virtual",
+      "category": "Summit",
+      "color": "bg-[#0a9905]"
+    },
+    {
+      "id": "8",
+      "title": "Data Engineering Bootcamp",
+      "date": "March 10, 2027",
+      "time": "09:00 AM",
+      "location": "Austin, TX",
+      "format": "Hybrid",
+      "category": "Bootcamp",
+      "color": "bg-[#f1c307]"
+    },
+    {
+      "id": "9",
+      "title": "Women in Tech Breakfast",
+      "date": "April 05, 2027",
+      "time": "08:00 AM",
+      "location": "Atlanta, GA",
+      "format": "Onsite",
+      "category": "Networking",
+      "color": "bg-[#01134c]"
+    },
+    {
+      "id": "10",
+      "title": "Next-Gen UI/UX Forum",
+      "date": "May 12, 2027",
+      "time": "11:00 AM",
+      "location": "Virtual",
+      "format": "Virtual",
+      "category": "Forum",
+      "color": "bg-[#3bb4ff]"
+    }
+  ],
+  "trainings": [
+    {
+      "id": "1",
+      "title": "Advanced Kubernetes Architecture",
+      "instructor": "Alan Turing",
+      "duration": "4 Weeks",
+      "level": "Advanced",
+      "format": "Hybrid",
+      "description": "Master multi-cluster deployments."
+    },
+    {
+      "id": "5",
+      "title": "SRE Fundamentals",
+      "instructor": "Margaret Hamilton",
+      "duration": "3 Weeks",
+      "level": "Intermediate",
+      "format": "Hybrid",
+      "description": "SLIs, SLOs, and incident response."
+    },
+    {
+      "id": "7",
+      "title": "AWS Certified Solutions Architect",
+      "instructor": "Jeff B.",
+      "duration": "10 Weeks",
+      "level": "Beginner to Advanced",
+      "format": "Online",
+      "description": "Prep for the AWS exam."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "Sarah Jenkins",
+      "role": "CTO",
+      "company": "TechNova",
+      "rating": "5",
+      "quote": "MQGen transformed our legacy infrastructure."
+    },
+    {
+      "id": "2",
+      "name": "Marcus Wright",
+      "role": "VP Engineering",
+      "company": "FinServe",
+      "rating": "5",
+      "quote": "Zero downtime during our migration."
+    },
+    {
+      "id": "3",
+      "name": "Elena Rodriguez",
+      "role": "Director of IT",
+      "company": "HealthPlus",
+      "rating": "4",
+      "quote": "Incredible support and deep expertise."
+    },
+    {
+      "id": "4",
+      "name": "David Kim",
+      "role": "CEO",
+      "company": "StartupX",
+      "rating": "5",
+      "quote": "They helped us scale from 1k to 1M users."
+    },
+    {
+      "id": "5",
+      "name": "Rachel Green",
+      "role": "CISO",
+      "company": "SecureBank",
+      "rating": "5",
+      "quote": "Their zero-trust approach is industry-leading."
+    },
+    {
+      "id": "6",
+      "name": "Tom Hardy",
+      "role": "Lead Architect",
+      "company": "RetailGiant",
+      "rating": "4",
+      "quote": "Great Kubernetes training for our team."
+    },
+    {
+      "id": "7",
+      "name": "Nina Simone",
+      "role": "Product Manager",
+      "company": "LogisticsHub",
+      "rating": "5",
+      "quote": "Delivered our custom portal 2 months early."
+    },
+    {
+      "id": "8",
+      "name": "Oscar Wilde",
+      "role": "Data Head",
+      "company": "AnalyticsPro",
+      "rating": "5",
+      "quote": "Data lakes are finally manageable."
+    },
+    {
+      "id": "9",
+      "name": "Fiona Apple",
+      "role": "COO",
+      "company": "EcoEnergy",
+      "rating": "4",
+      "quote": "Saved us 30% on our AWS bill."
+    },
+    {
+      "id": "10",
+      "name": "George Lucas",
+      "role": "Director",
+      "company": "MediaCorp",
+      "rating": "5",
+      "quote": "Flawless streaming infrastructure setup."
+    }
+  ],
+  "success_stories": [
+    {
+      "id": "1",
+      "title": "Global Migration for FinCorp",
+      "industry": "Finance",
+      "metric": "40% Cost Reduction",
+      "desc": "Moved 1000+ apps to AWS."
+    },
+    {
+      "id": "2",
+      "title": "Zero-Trust for HealthNet",
+      "industry": "Healthcare",
+      "metric": "0 Breaches",
+      "desc": "Secured PHI data across 50 hospitals."
+    },
+    {
+      "id": "3",
+      "title": "Scaling E-Commerce",
+      "industry": "Retail",
+      "metric": "3x Traffic",
+      "desc": "Handled Black Friday with auto-scaling."
+    },
+    {
+      "id": "4",
+      "title": "AI Supply Chain",
+      "industry": "Logistics",
+      "metric": "20% Faster",
+      "desc": "Predictive models optimized routing."
+    },
+    {
+      "id": "5",
+      "title": "Blockchain Ledgers",
+      "industry": "Legal",
+      "metric": "100% Auditability",
+      "desc": "Immutable contract tracking."
+    },
+    {
+      "id": "6",
+      "title": "Serverless Transformation",
+      "industry": "Media",
+      "metric": "60% Cheaper",
+      "desc": "Moved video encoding to Lambda."
+    },
+    {
+      "id": "7",
+      "title": "Data Mesh Adoption",
+      "industry": "Analytics",
+      "metric": "10x Queries",
+      "desc": "Decentralized data teams."
+    },
+    {
+      "id": "8",
+      "title": "IoT Edge Computing",
+      "industry": "Manufacturing",
+      "metric": "<10ms Latency",
+      "desc": "Real-time robotics processing."
+    },
+    {
+      "id": "9",
+      "title": "K8s Operator Creation",
+      "industry": "SaaS",
+      "metric": "100% Automated",
+      "desc": "Automated tenant provisioning."
+    },
+    {
+      "id": "10",
+      "title": "DevSecOps Pipeline",
+      "industry": "GovTech",
+      "metric": "Daily Deploys",
+      "desc": "From monthly to daily secure releases."
+    }
+  ],
+  "admin": {
+    "email": "[EMAIL_ADDRESS]",
+    "password": "[PASSWORD]"
+  },
+  "event_registrations": [
+    {
+      "id": "1781683870925",
+      "eventId": "3",
+      "eventTitle": "AI in FinTech Leadership Panel",
+      "name": "Nuwan Perera",
+      "email": "nuwanperera@gmail.com",
+      "phone": "076699924",
+      "company": "ABC",
+      "role": "aa",
+      "date": "2026-06-17T08:11:10.925Z"
+    }
+  ],
+  "training_applications": [
+    {
+      "id": "1781683962703",
+      "programId": "1",
+      "programTitle": "Advanced Kubernetes Architecture",
+      "name": "Nuwan Perera",
+      "email": "nuwanperera@gmail.com",
+      "phone": "076699924",
+      "company": "ABC",
+      "role": "aa",
+      "date": "2026-06-17T08:12:42.703Z"
+    }
+  ],
+  "contact_settings": [
+    {
+      "id": "1785393502621",
+      "hub1_address": "Atlanta, Georgia, 007",
+      "hub1_desc": "Primary center for enterprise strategy, cloud architecture, and client relations.",
+      "hub2_address": "Hyderabad, Telangana, India",
+      "hub2_desc": "Core engineering, 24/7 technical operations, and quality assurance labs.",
+      "hub1_name": "North America Hub",
+      "hub2_name": "Asia Pacific Hub",
+      "phone": "+1 (678) 451-8121",
+      "email": "info@mqgen.com",
+      "weekday_hours": "08:00 AM - 05:00 PM (EST)",
+      "weekend_hours": "Closed",
+      "social_youtube": "https://www.youtube.com/@MQGENSolutions",
+      "social_linkedin": "https://www.linkedin.com/in/mqgen-solutions/",
+      "social_whatsapp": "+1 (678) 451-8121",
+      "footer_tagline": ""
+    }
+  ],
+  "contact_submissions": [
+    {
+      "id": "1786529704286",
+      "date": "2026-08-12T10:15:04.286Z",
+      "name": "John Doe",
+      "email": "john@gmail.com",
+      "phone": "+941234567",
+      "message": "aavs",
+      "type": "General Inquiry"
+    }
+  ],
+  "consultation_requests": [
+    {
+      "id": "1786529754351",
+      "date": "2026-08-12T10:15:54.351Z",
+      "name": "Johnny",
+      "company": "Perera",
+      "email": "johnny@gmail.com",
+      "preferred_date": "2026-08-20",
+      "topic": "Cybersecurity Audit",
+      "details": "sswwe",
+      "type": "Consultation Request"
+    }
+  ],
+  "admin_users": [
+    {
+      "id": "1",
+      "name": "MQGen Administrator",
+      "email": "mqgenadmin@gmail.com",
+      "phone": "+1(678)-451-8121",
+      "password": "805f90f04a865205b715394e90b99225:d301ec616c2113e63e10ceaed1394954ce7f2b2d1ccad112c93155296ce51120189502f306dc02dbc9cb49a48026219b5cff217683d70b329e9b7a230a09fd71",
+      "createdAt": "2026-08-14T08:09:41.446Z"
+    }
+  ]
+}
